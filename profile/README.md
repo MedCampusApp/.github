@@ -6,14 +6,14 @@
 
 ### Içida nima bor
 
-| | |
-|:--|:--|
-| **Darslar** | 14 ta fan. Muhim atamalar örni böş turadi, ularni özingiz töldirasiz, javob darhol tekşiriladi |
-| **Testlar** | Oddiy savollar, klinik masalalar va ketma-ketlik tuziş, har birining izohi bilan |
-| **Takrorlaş** | Notöğri javob kartoçkaga aylanadi. Eslagan sari keyingi takrorlaş uzoqlaşadi |
-| **3D atlas** | 649 ta tuzilma: suyaklar, muskullar, tomirlar, nervlar va içki a'zolar, lotinça nomlari bilan |
-| **AI repetitor** | Savollaringizga dars matniga tayanib javob beradi |
-| **Kalkulyatorlar** | 20 ta klinik şkala va formula, manbalari körsatilgan |
+<table>
+<tr><td><b>Darslar</b></td><td>14 ta fan. Muhim atamalar örni böş turadi, ularni özingiz töldirasiz, javob darhol tekşiriladi</td></tr>
+<tr><td><b>Testlar</b></td><td>Oddiy savollar, klinik masalalar va ketma-ketlik tuziş, har birining izohi bilan</td></tr>
+<tr><td><b>Takrorlaş</b></td><td>Notöğri javob kartoçkaga aylanadi. Eslagan sari keyingi takrorlaş uzoqlaşadi</td></tr>
+<tr><td><b>3D atlas</b></td><td>649 ta tuzilma: suyaklar, muskullar, tomirlar, nervlar va içki a'zolar, lotinça nomlari bilan</td></tr>
+<tr><td><b>AI repetitor</b></td><td>Savollaringizga dars matniga tayanib javob beradi</td></tr>
+<tr><td><b>Kalkulyatorlar</b></td><td>20 ta klinik şkala va formula, manbalari körsatilgan</td></tr>
+</table>
 
 Har bir fanning birinçi darsi bepul, röyxatdan ötiş şart emas.
 
